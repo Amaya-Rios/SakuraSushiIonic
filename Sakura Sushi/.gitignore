@@ -39,7 +39,7 @@ __screenshots__/
 *.timestamp-*-*.mjs
 
 node_modules/
-dist/Tengo 
+dist/
 .env
 serviceAccountKey.json
 backend/serviceAccountKey.json
