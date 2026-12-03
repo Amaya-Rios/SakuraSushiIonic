@@ -1,0 +1,20 @@
+.logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-left: 10px;
+}
+
+ion-title{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+ion-toolbar {
+    --background: #d62828;
+}
+
+ion-icon {
+    color: white;
+}

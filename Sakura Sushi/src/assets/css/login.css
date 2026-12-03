@@ -1,0 +1,105 @@
+ion-content {
+  --background: #000000;
+}
+.login-container {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-card ion-card-title {
+  color: #d62828;
+  font-weight: bold;
+  text-align: center;
+}
+
+.login-card ion-card-subtitle {
+  text-align: center;
+}
+
+.login-card ion-input {
+  margin-bottom: 15px;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px;
+  --background: #d62828;
+  color: white;
+  border: none;
+  --border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  --background: #b71c1c;
+}
+
+ion-icon {
+  cursor: pointer;
+  margin-left: 10px;
+  color: #d62828;
+}
+
+.registro-link{
+  --background: transparent;
+  --background-hover: transparent;
+  --background-activated: transparent;
+  --box-shadow: none;
+  color: #d62828;
+  text-transform: none;
+  font-size: 0.9em;
+
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+}
+.success-message {
+  color: green;
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    margin: 10px
+  }
+  .login-card ion-card-title {
+    font-size: 1.5em;
+  }
+}
+
+.form-modal .modal-content {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.form-modal ion-toolbar {
+    --background: #d62828;
+    --color: white;
+}
+
+.form-modal ion-content {
+    --background: white;
+    --color: black;
+}
+
+.form-modal p {
+    color: black;
+    margin-bottom: 12px;
+}

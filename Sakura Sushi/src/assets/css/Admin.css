@@ -1,0 +1,130 @@
+ion-content{
+    --background: #000000;
+}
+
+ion-card-title{
+    color: #d62828;
+    font-weight: bold;
+    text-align: center;
+}
+
+.admin-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.admin-card {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .admin-container {
+    flex-direction: row;
+    align-items: flex-start;
+    }
+}
+
+.admin-card h1{
+    color: #d62828;
+    margin-bottom: 20px;
+}
+.admin-card h2{
+    color: #d62828;
+
+}
+
+.form-card{
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: none;
+    text-align: center;
+}
+
+
+
+.table-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+
+ion-select, ion-input{
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-top: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+
+.btn-agregar {
+    --background: #d62828;
+    --background-hover: #b71c1c;
+    --background-activated: #9d0208;
+}
+
+ion-button {
+    margin: 5px;
+    --background: #d62828;
+    --background-hover: #b71c1c;
+    --background-activated: #9d0208;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+/*Para formularios de nuevo usuario, edición y platillos*/
+.form-modal{
+    --width: 90%;
+    --max-width: 500px;
+    --height: auto;
+    --border-radius: 12px;
+    --box-shadow: 0 28px 48px rgba(0, 0, 0, 0.1);
+}
+
+ion-modal {
+    --backdrop-opacity: 0.6;
+}
+.modal-content {
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  max-width: 500px;
+}
+.modal-content h2{
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.success-message {
+  color: green;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+}
